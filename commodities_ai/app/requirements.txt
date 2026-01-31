@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+yfinance
+tensorflow
+scikit-learn
+plotly
+ta
+phidata>=2.4.0
+python-dotenv
+duckduckgo-search
+groq
+openai
